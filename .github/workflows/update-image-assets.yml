@@ -2,17 +2,15 @@ name: Update Image Assets
 
 on:
   workflow_dispatch:
-  pull_request:
+  push:
     branches:
       - main
-    types:
-      - closed
 
 jobs:
   update-images:
     if: >
       github.event_name == 'workflow_dispatch' ||
-      (github.event.pull_request.merged == true && contains(github.event.pull_request.title, 'update game data'))
+      contains(github.event.head_commit.message, 'update game data')
     runs-on: ubuntu-latest
     steps:
       - name: Configure AWS Credentials
