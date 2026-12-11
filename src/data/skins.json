@@ -3113,6 +3113,12 @@
       "skinName": null,
       "avatarId": "char_4213_skybx_2",
       "sortId": -1
+    },
+    {
+      "skinId": "char_4213_skybx@epoque#62",
+      "skinName": "探天",
+      "avatarId": "char_4213_skybx_epoque#62",
+      "sortId": 146
     }
   ],
   "char_4218_aigis": [
@@ -3720,7 +3726,7 @@
     },
     {
       "skinId": "char_336_folivo@wild#11",
-      "skinName": "新地形",
+      "skinName": "Unseen Terrain",
       "avatarId": "char_336_folivo_wild#11",
       "sortId": 343
     }
