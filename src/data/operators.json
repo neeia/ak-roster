@@ -43333,6 +43333,9 @@
     "factions": [
       "rhodes"
     ],
+    "factionsHidden": [
+      "babel"
+    ],
     "pools": [
       "Free"
     ],
@@ -44375,6 +44378,9 @@
     "isCnOnly": false,
     "factions": [
       "sargon"
+    ],
+    "factionsHidden": [
+      "columbia"
     ],
     "pools": [
       "Free"
@@ -50192,7 +50198,8 @@
       "rhodes"
     ],
     "factionsHidden": [
-      "rim"
+      "rim",
+      "babel"
     ],
     "pools": [
       "Free"
@@ -61420,6 +61427,9 @@
     "factions": [
       "rhodes"
     ],
+    "factionsHidden": [
+      "babel"
+    ],
     "pools": [
       "Kernel",
       "Kernel CN",
@@ -61792,9 +61802,6 @@
     "isCnOnly": false,
     "factions": [
       "rhodes"
-    ],
-    "factionsHidden": [
-      "ursus"
     ],
     "pools": [
       "Free"
@@ -64768,6 +64775,9 @@
     "factions": [
       "victoria"
     ],
+    "factionsHidden": [
+      "kjerag"
+    ],
     "pools": [
       "Free"
     ],
@@ -66256,9 +66266,6 @@
     "factions": [
       "rhodes"
     ],
-    "factionsHidden": [
-      "columbia"
-    ],
     "pools": [
       "Standard"
     ],
@@ -67673,7 +67680,8 @@
       "followers"
     ],
     "factionsHidden": [
-      "kazimierz"
+      "kazimierz",
+      "rhodes"
     ],
     "pools": [
       "Kernel",
@@ -78472,6 +78480,9 @@
     "isCnOnly": false,
     "factions": [
       "rhodes"
+    ],
+    "factionsHidden": [
+      "kazimierz"
     ],
     "pools": [
       "Kernel",
@@ -92157,7 +92168,7 @@
     "class": "Supporter",
     "branch": {
       "id": "supportiveranger",
-      "name": "Supportiveranger - 游击手"
+      "name": "Supportive Ranger"
     },
     "isCnOnly": true,
     "factions": [
@@ -92531,9 +92542,9 @@
     "class": "Supporter",
     "branch": {
       "id": "supportiveranger",
-      "name": "Supportiveranger - 游击手"
+      "name": "Supportive Ranger"
     },
-    "isCnOnly": true,
+    "isCnOnly": false,
     "factions": [
       "bolivar"
     ],
@@ -92544,7 +92555,7 @@
       {
         "skillId": "skchr_pedro_1",
         "iconId": null,
-        "skillName": "标记射击",
+        "skillName": "Marker Bolt",
         "masteries": [
           {
             "masteryLevel": 1,
@@ -92608,7 +92619,7 @@
       {
         "skillId": "skchr_pedro_2",
         "iconId": null,
-        "skillName": "交替撤离",
+        "skillName": "Staggered Evacuation",
         "masteries": [
           {
             "masteryLevel": 1,
@@ -92672,11 +92683,11 @@
     ],
     "moduleData": [],
     "potentials": [
-      "部署费用-1",
-      "再部署时间-4秒",
-      "攻击力+30",
-      "天赋效果增强",
-      "部署费用-1"
+      "DP Cost -1",
+      "Redeployment Time -4 sec",
+      "ATK +30",
+      "Improves Talent",
+      "DP Cost -1"
     ],
     "skillLevels": [
       {
@@ -92828,7 +92839,7 @@
     "class": "Supporter",
     "branch": {
       "id": "supportiveranger",
-      "name": "Supportiveranger - 游击手"
+      "name": "Supportive Ranger"
     },
     "isCnOnly": true,
     "factions": [
@@ -96551,6 +96562,9 @@
     "isCnOnly": false,
     "factions": [
       "higashi"
+    ],
+    "factionsHidden": [
+      "rhodes"
     ],
     "pools": [
       "Kernel",
@@ -100822,7 +100836,7 @@
       "rhodes"
     ],
     "factionsHidden": [
-      "ursus"
+      "sargon"
     ],
     "pools": [
       "Standard"
@@ -113515,7 +113529,7 @@
       "id": "blastcaster",
       "name": "Blast"
     },
-    "isCnOnly": true,
+    "isCnOnly": false,
     "factions": [
       "columbia"
     ],
@@ -113526,7 +113540,7 @@
       {
         "skillId": "skchr_aphris_1",
         "iconId": null,
-        "skillName": "连续映射",
+        "skillName": "Continuous Mapping",
         "masteries": [
           {
             "masteryLevel": 1,
@@ -113590,7 +113604,7 @@
       {
         "skillId": "skchr_aphris_2",
         "iconId": null,
-        "skillName": "临界瞬爆",
+        "skillName": "Prompt Criticality",
         "masteries": [
           {
             "masteryLevel": 1,
@@ -113654,7 +113668,7 @@
       {
         "skillId": "skchr_aphris_3",
         "iconId": null,
-        "skillName": "混沌的本质",
+        "skillName": "The Essence of Chaos",
         "masteries": [
           {
             "masteryLevel": 1,
@@ -113718,7 +113732,7 @@
     ],
     "moduleData": [
       {
-        "moduleName": "第三相态",
+        "moduleName": "The Third Phase",
         "moduleId": "uniequip_002_aphris",
         "typeName": "BLA-Y",
         "stages": [
@@ -113788,15 +113802,15 @@
             "category": 3
           }
         ],
-        "isCnOnly": true
+        "isCnOnly": false
       }
     ],
     "potentials": [
-      "部署费用-1",
-      "再部署时间-4秒",
-      "攻击力+35",
-      "部署费用-1",
-      "第二天赋效果增强"
+      "DP Cost -1",
+      "Redeployment Time -4 sec",
+      "ATK +35",
+      "DP Cost -1",
+      "Improves Second Talent"
     ],
     "skillLevels": [
       {
@@ -116079,6 +116093,9 @@
     "factions": [
       "elite",
       "rhodes"
+    ],
+    "factionsHidden": [
+      "babel"
     ],
     "pools": [
       "Standard"
@@ -122422,7 +122439,7 @@
         "isCnOnly": false
       },
       {
-        "moduleName": "沟通小助手",
+        "moduleName": "Communication Helper",
         "moduleId": "uniequip_003_blaze2",
         "typeName": "PRI-Y",
         "stages": [
@@ -122492,7 +122509,7 @@
             "category": 3
           }
         ],
-        "isCnOnly": true
+        "isCnOnly": false
       }
     ],
     "potentials": [
@@ -125118,6 +125135,9 @@
     "factions": [
       "siracusa"
     ],
+    "factionsHidden": [
+      "higashi"
+    ],
     "pools": [
       "Kernel",
       "Kernel CN",
@@ -126673,6 +126693,9 @@
       "elite",
       "rhodes"
     ],
+    "factionsHidden": [
+      "ursus"
+    ],
     "pools": [
       "Free"
     ],
@@ -127397,6 +127420,9 @@
     "isCnOnly": false,
     "factions": [
       "rhodes"
+    ],
+    "factionsHidden": [
+      "babel"
     ],
     "pools": [
       "Free"
@@ -132764,7 +132790,8 @@
       "rhodes"
     ],
     "factionsHidden": [
-      "siracusa"
+      "siracusa",
+      "ursus"
     ],
     "pools": [
       "Free"
@@ -136922,6 +136949,9 @@
     "factions": [
       "sweep",
       "rhodes"
+    ],
+    "factionsHidden": [
+      "babel"
     ],
     "pools": [
       "Standard"
@@ -142215,6 +142245,9 @@
     "factions": [
       "rhodes"
     ],
+    "factionsHidden": [
+      "babel"
+    ],
     "pools": [
       "Kernel",
       "Kernel CN",
@@ -144079,7 +144112,7 @@
         "isCnOnly": false
       },
       {
-        "moduleName": "“独属自己的一隅”",
+        "moduleName": "'A Private Corner of One's Own'",
         "moduleId": "uniequip_003_reed2",
         "typeName": "INC-Y",
         "stages": [
@@ -144149,7 +144182,7 @@
             "category": 3
           }
         ],
-        "isCnOnly": true
+        "isCnOnly": false
       }
     ],
     "potentials": [
@@ -164693,7 +164726,8 @@
       "kazimierz"
     ],
     "factionsHidden": [
-      "followers"
+      "followers",
+      "rhodes"
     ],
     "pools": [
       "Limited"
@@ -166242,6 +166276,9 @@
     "isCnOnly": false,
     "factions": [
       "rhodes"
+    ],
+    "factionsHidden": [
+      "babel"
     ],
     "pools": [
       "Standard"
@@ -168756,6 +168793,9 @@
     "isCnOnly": false,
     "factions": [
       "rim"
+    ],
+    "factionsHidden": [
+      "rhodes"
     ],
     "pools": [
       "Free"
