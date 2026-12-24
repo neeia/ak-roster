@@ -3177,6 +3177,12 @@
       "skinName": "Seedsower",
       "avatarId": "char_002_amiya_test#1",
       "sortId": 6
+    },
+    {
+      "skinId": "char_002_amiya@sale#21",
+      "skinName": "Rippling Moonlight",
+      "avatarId": "char_002_amiya_sale#21",
+      "sortId": 31
     }
   ],
   "char_405_absin": [
@@ -3666,7 +3672,7 @@
     },
     {
       "skinId": "char_4198_christ@epoque#56",
-      "skinName": "底绒舞会",
+      "skinName": "The Underfur Soirée",
       "avatarId": "char_4198_christ_epoque#56",
       "sortId": 137
     }
@@ -6617,6 +6623,12 @@
       "sortId": -1
     },
     {
+      "skinId": "char_4133_logos@sale#21",
+      "skinName": "Under Wings of Shadow",
+      "avatarId": "char_4133_logos_sale#21",
+      "sortId": 32
+    },
+    {
       "skinId": "char_4133_logos@ambienceSynesthesia#6",
       "skinName": "Radiant Serenity",
       "avatarId": "char_4133_logos_ambienceSynesthesia#6",
@@ -7587,6 +7599,12 @@
       "skinName": null,
       "avatarId": "char_4132_ascln_2",
       "sortId": -1
+    },
+    {
+      "skinId": "char_4132_ascln@sale#21",
+      "skinName": "Upon Pavilions of Jade",
+      "avatarId": "char_4132_ascln_sale#21",
+      "sortId": 33
     },
     {
       "skinId": "char_4132_ascln@iteration#4",
