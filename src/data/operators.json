@@ -151390,7 +151390,7 @@
       "id": "shotprotector",
       "name": "Sentry Protector"
     },
-    "isCnOnly": true,
+    "isCnOnly": false,
     "factions": [
       "elite",
       "rhodes"
@@ -151405,7 +151405,7 @@
       {
         "skillId": "skchr_mcnist_1",
         "iconId": null,
-        "skillName": "聚类分析",
+        "skillName": "Cluster Analysis",
         "masteries": [
           {
             "masteryLevel": 1,
@@ -151469,7 +151469,7 @@
       {
         "skillId": "skchr_mcnist_2",
         "iconId": null,
-        "skillName": "协防术式",
+        "skillName": "Combination Defense Techniques",
         "masteries": [
           {
             "masteryLevel": 1,
@@ -151533,7 +151533,7 @@
       {
         "skillId": "skchr_mcnist_3",
         "iconId": null,
-        "skillName": "工程学十字星",
+        "skillName": "Engineering Crux",
         "masteries": [
           {
             "masteryLevel": 1,
@@ -151597,7 +151597,7 @@
     ],
     "moduleData": [
       {
-        "moduleName": "机械师特勤证章",
+        "moduleName": "Mechanist's Special Operator Badge",
         "moduleId": "uniequip_002_mcnist",
         "typeName": "SO-A",
         "stages": [
@@ -151620,15 +151620,15 @@
             "category": 3
           }
         ],
-        "isCnOnly": true
+        "isCnOnly": false
       }
     ],
     "potentials": [
-      "部署费用-1",
-      "再部署时间-4秒",
-      "防御力+28",
-      "第二天赋效果增强",
-      "部署费用-1"
+      "DP Cost -1",
+      "Redeployment Time -4 sec",
+      "DEF +28",
+      "Improves Second Talent",
+      "DP Cost -1"
     ],
     "skillLevels": [
       {
